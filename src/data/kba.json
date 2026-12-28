@@ -8968,12 +8968,12 @@
     "spCode": "",
     "webreqCode": "",
     "pdfUrl": "https://www.gentoftehospital.dk/afdelinger-og-klinikker/klinisk-biokemisk-afdeling/metodeblade/K/Kreatinin%20(ABL)%20(Blod).pdf",
-    "unit": "µmol/L",
+    "unit": "mL/min",
     "section": "POCT",
     "hospital": "Herlev og Gentofte Hospital",
     "department": "Klinisk Biokemisk Afdeling",
-    "inUseDate": "23-11-2026",
-    "revisionDate": "23-11-2029",
+    "inUseDate": "26-11-2026",
+    "revisionDate": "26-11-2029",
     "replaces": "28-03-2022",
     "indication": {
       "summary": "Indikation: Mistanke om nyresygdom (forstyrrelser i væske- og elektrolytbalancen). Forundersøgelse af patienter, der skal behandles med lægemidler, hvis udskillelse er afhængig af nyrefunktionen. Monitorering af patienter med nyresygdom, især kroniske nyresygdomme men også akut nyresvigt. Forprøve til visse billeddiagnostiske undersøgelse med brug af kontraststof. Man skal være opmærksom på, at P-Kreatinin kan stige relativt langsomt hos patienter med en lille muskelmasse og en lav fødeindtagelse trods en kraftigt faldende glomerulær filtrationshastighed (GFR). Resultatvurdering:",
@@ -14407,8 +14407,8 @@
     "section": "KOAGULATION",
     "hospital": "Herlev og Gentofte Hospital",
     "department": "Klinisk Biokemisk Afdeling",
-    "inUseDate": "21-08-2026",
-    "revisionDate": "21-09-2029",
+    "inUseDate": "04-12-2026",
+    "revisionDate": "04-12-2028",
     "replaces": "06-11-2025",
     "indication": {
       "summary": "Trombocytterne er del af det hæmostatiske system og lavt antal kan medføre blødningstendens. Lavt antal ses ved reduceret produktion (eks. suppression af knoglemarven ved cytostatika behandling eller malign transformation af andre cellelinjer), øget perifer destruktion (eks. idiopatisk trombocytopenisk purpura (ITP), trombotisk trombocytopenisk purpura (TTP)), ved øget perifert forbrug (f.eks. dissemineret intravaskulær koagulation (DIC) og traumer) samt ved splenomegali. Forhøjede værdier kan ses reaktivt og sekundært til flere tilstande. Svært forhøjede værdier ses ved myeloproliferative sygdomme.",
@@ -15734,8 +15734,8 @@
     "section": "KEMI",
     "hospital": "Herlev og Gentofte Hospital",
     "department": "Klinisk Biokemisk Afdeling",
-    "inUseDate": "18-09-2026",
-    "revisionDate": "18-12-2026",
+    "inUseDate": "10-12-2026",
+    "revisionDate": "10-12-2029",
     "replaces": "",
     "indication": {
       "summary": "Kolesterol non-HDL;P beregnes som kolesterol;P minus kolesterol HDL;P og udgør således den samlede koncentration af atherogene apolipoprotein B holdige partikler i blodet. Bestemmelsen af kolesterol non-HDL;P anvendes ved risikovurdering og terapikontrol ved hjertekarsygdom. Særligt hos patienter med højt niveau af triglycerider i blodet kan kolesterol non-HDL;P være en bedre markør for den kardiovaskulære risiko. Høje værdier er forbundet med øget risiko for hjertekarsygdom og risikoen er stigende med stigende værdier. I SCORE2 anvendes non-HDL kolesterol;P til bestemmelse af 10 års risiko for kardiovaskulære events. https://nbv.cardio.dk/kapitel/forebyggelse/ https://nbv.cardio.dk/kapitel/dyslipidaemi/ https://www.dsam.dk/vejledninger/hjerte/risikovurdering",
@@ -15789,6 +15789,91 @@
     "history": [],
     "dataQualityFlags": [
       "Automatisk oprettet kladde fra PDF-scraping. Alle felter er maskinudtrukne og bør efterses mod kildedokumentet før de regnes som verificerede.",
+      "Referenceinterval udtrukket automatisk fra PDF-scraping — bør verificeres mod kildedokumentet."
+    ]
+  },
+  {
+    "id": "M-317/01",
+    "documentNumber": "",
+    "slug": "kreatinin-clearance-nyre-npu14048",
+    "name": "Kreatinin-clearance (Nyre)",
+    "letter": "K",
+    "npu": "NPU14048",
+    "labka": "",
+    "labkaFullName": "",
+    "spCode": "",
+    "webreqCode": "",
+    "pdfUrl": "https://www.gentoftehospital.dk/afdelinger-og-klinikker/klinisk-biokemisk-afdeling/metodeblade/K/Kreatinin-clearance%20(Nyre).pdf",
+    "unit": "mL/min",
+    "section": "KEMI",
+    "hospital": "Herlev og Gentofte Hospital",
+    "department": "Klinisk Biokemisk Afdeling",
+    "inUseDate": "10-12-2026",
+    "revisionDate": "10-03-2027",
+    "replaces": "",
+    "indication": {
+      "summary": "Bestemmelse af GFR ved kreatinin-clearance anbefales kun hos personer, hvor eGFR skønnes upålideligt, og som kan gennemføre sikker urinopsamling. (DNS, DPS, DSKB, DSKFNM Rapport Kronisk nyresygdom 2024). Korrekt angivelse af urinopsamling (volumen og tid) er vigtig for at undgå betydelig usikkerhed på resultatet af beregningen. Anvendes til vurdering af den glomerulære filtrationshastighed (GFR), især når der ønskes en måling baseret på plasma-kreatinin og døgnurin.",
+      "elevated": [
+        "-Hyperfiltration, fx tidligt ved diabetes eller graviditet"
+      ],
+      "decreased": [
+        "-Nedsat glomerulær filtrationshastighed ved akut eller kronisk nyresygdom -Dehydrering eller nedsat renal perfusion"
+      ]
+    },
+    "sample": {
+      "material": "Beregnet parameter baseret på Kreatinin;P NPU04998 og Kreatinin;U NPU09102 samt urinvolumen og opsamlingstid. Se metodeblad M-024 og M-085.",
+      "tube": "",
+      "tubeColor": "",
+      "minVolume": "Se metodeblad for Kreatinin;P (M-024) og Kreatinin;U (M-085). Samlet urinvolumen og opsamlingstid skal foreligge.",
+      "specialConditions": ""
+    },
+    "referenceIntervals": [
+      { "target": "Alle", "age": "0–1 dage", "range": "6–24", "unit": "ml/min" },
+      { "target": "Alle", "age": "1 dag–5 år", "range": "18–60", "unit": "ml/min" },
+      { "target": "Alle", "age": "5–10 år", "range": "36–132", "unit": "ml/min" },
+      { "target": "Alle", "age": "10–15 år", "range": "48–180", "unit": "ml/min" },
+      { "target": "Alle", "age": "15–20 år", "range": "60–174", "unit": "ml/min" },
+      { "target": "Alle", "age": "20–30 år", "range": "72–168", "unit": "ml/min" },
+      { "target": "Alle", "age": "30–50 år", "range": "48–150", "unit": "ml/min" },
+      { "target": "Alle", "age": "50–70 år", "range": "42–126", "unit": "ml/min" },
+      { "target": "Alle", "age": "70–110 år", "range": "24–84", "unit": "ml/min" }
+    ],
+    "referenceNote": "",
+    "alarmLimits": "Ingen.",
+    "logistics": {
+      "laboratory": "Herlev og Gentofte klinisk biokemisk afdeling",
+      "frequency": "Døgnet rundt alle ugens dage.",
+      "turnaroundTime": "Svartid for 90% af analyserne er maksimalt 60 minutter. For praksisprøver svares samme dag.",
+      "handling": {},
+      "stability": {},
+      "transport": {},
+      "preanalyticalErrors": "Ufuldstændig urinopsamling. Ukorrekt angivelse af urinvolumen eller opsamlingstid. Utilstrækkelig blanding af døgnurin inden prøveudtagning. Indtag af kødrige måltider. Intens fysisk aktivitet."
+    },
+    "method": {
+      "accredited": false,
+      "traceability": "Via de indgående analyser Kreatinin;P og Kreatinin;U samt bestemmelse af urinvolumen og opsamlingstid. Se metodeblad M-024 og M-085.",
+      "principle": "Ud fra beregningen Kreatinin-clearance (mL/min) = U-kreatinin (mmol/L) × 1000 × urinvolumen (mL) P-kreatinin (µmol/L) × opsamlingstid (24 timer) × 60",
+      "instrument": "Siemens Atellica CH 930 til bestemmelse af P-Kreatinin og UKreatinin.",
+      "calibrator": "Ingen selvstændig kalibrator – da beregnet. Se metodeblad for U-Kreatinin (M-085) og P-Kreatinin (M024).",
+      "reagent": "Ingen selvstændige reagenser – da beregnet. Se metodeblad for U-Kreatinin (M-085) og P-Kreatinin (M024).",
+      "externalQC": "Analysen følges med ekstern kvalitetskontrol for de to indgående analyser: Se metodeblad for U-Kreatinin (M-085) og PKreatinin (M-024).",
+      "precisionControls": [
+        {
+          "name": "Se metodeblad for U-Kreatinin (M-085) og P-Kreatinin (M-024).",
+          "level": "Se metodeblad for U-Kreatinin (M-085) og P-Kreatinin (M-024).",
+          "cv": "Kreatinin-clearance: 7,8% Baseret på estimeret 1320,1–1681,2 mL/døgn og nedenstående intermediære præcision for de to indgående parametre: P-Kreatinin: 3,7% U-Kreatinin: 4,7%"
+        }
+      ],
+      "clinicalDifference": "Ved to prøver på samme patient (målt med ovennævnte analysemetode og beregning) er den mindste klinisk signifikante forskel på de to svar 41 % beregnet på baggrund af en skønnet biologisk variation på 13,6 %.",
+      "interference": {
+        "biasNote": "Interferens for U-Kreatinin og P-Kreatinin fremgår af henholdsvis metodeblad M-085 og M-024. Interferens ved bestemmelse af U-Kreatinin og/eller P-Kreatinin kan medføre fejlagtig beregning af kreatinin-clearance."
+      },
+      "comments": "Beregningen forudsætter korrekt og fuldstændig urinopsamling samt korrekt angivelse af urinvolumen og opsamlingstid. P-Kreatinin bør være stabilt i opsamlingsperioden. Kreatinin-clearance overestimerer den glomerulære filtrationshastighed (GFR) som følge af tubulær sekretion af kreatinin."
+    },
+    "history": [],
+    "dataQualityFlags": [
+      "Automatisk oprettet kladde fra PDF-scraping. Alle felter er maskinudtrukne og bør efterses mod kildedokumentet før de regnes som verificerede.",
+      "Navn kunne ikke udtrækkes pålideligt fra PDF'en og er sat til filnavnet i stedet — ikke det kanoniske \";P\"-format. Bør rettes manuelt.",
       "Referenceinterval udtrukket automatisk fra PDF-scraping — bør verificeres mod kildedokumentet."
     ]
   }
